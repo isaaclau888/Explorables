@@ -14,6 +14,10 @@
         when light passes from one medium to another, like air to water. Try putting a straight straw at a slant into a
         glass filled with water and view it at different angles to see how the distortion changes.</p>
     <h2>1. Predict</h2>
+    <p>Which way does the submerged straw appear shifted?</p>
+    <button id="upBtn">Shifted upward</button>
+    <button id="downBtn">Shifted downward</button>
+    <p id="predictResult"></p>
     <p>The submerged section of the straw appears shifted upward and closer to the surface, making the water look
         shallower than it actually is. Why does it look like that? It is because light rays travelling from water into
         air bend away from the normal, creating a virtual image closer to the surface.</p>
@@ -24,7 +28,9 @@
     <canvas id="rayCanvas" width="600" height="350"></canvas>
     <input id="angle" type="range" min="0" max="80" value="30">
     <h2>3. Change Material</h2>
-    <button>Air</button><button>Water</button><button>Glass</button>
+    <button id="airBtn">Air</button>
+    <button id="waterBtn">Water</button>
+    <button id="glassBtn">Glass</button>
     <p>Among air, water, and glass, glass bends light the most, followed by water, while air bends light the least. A
         material's bending power depends on its refractive index. Air has a refractive index of approximately 1.00,
         water is 1.33, and glass is 1.50 to 1.70. Because light slows down more in glass than in water or air, glass has
@@ -33,6 +39,10 @@
     <p>The critical angle is the specific incident angle at which the refracted light ray travels along the boundary
         surface at 90 degrees. When the incident angle exceeds the critical angle, refraction stops completely and light
         undergoes total internal reflection, bouncing back into the denser medium.</p>
+    <p>Drag the slider to see the critical angle in action.</p>
+    <canvas id="criticalCanvas" width="600" height="350"></canvas>
+    <input id="criticalAngle" type="range" min="0" max="80" value="30">
+    <p id="criticalResult"></p>
     <h2>5. Real Life</h2>
     <p>When you go to a swimming pool, it appears to be shallower than it really is because light bends when leaving the
         water surface. Optical fibres also use a high-index core surrounded by lower-index cladding to keep light

@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.6;
+    background: #fff8e6;
+    color: #222
+}
+
+canvas {
+    border: 2px solid black;
+    display: block;
+    margin: 20px 0;
+    background: white;
+    border-radius: 8px;
+}
+
+button {
+    margin-right: 8px;
+    padding: 8px 14px;
+    background: #ffcc66;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+input {
+    width: 300px;
+}
+
+h1 {
+    color: #0066aa;
+}
+
+h2 {
+    margin-top: 40px;
+    color: #333;
+}
