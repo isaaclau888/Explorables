@@ -13,6 +13,7 @@
         straw, you know the straw still remains straight when you pull it out of the water. This is kind of an illusion
         when light passes from one medium to another, like air to water. Try putting a straight straw at a slant into a
         glass filled with water and view it at different angles to see how the distortion changes.</p>
+
     <h2>1. Predict</h2>
     <p>Which way does the submerged straw appear shifted?</p>
     <button id="upBtn">Shifted upward</button>
@@ -21,20 +22,25 @@
     <p>The submerged section of the straw appears shifted upward and closer to the surface, making the water look
         shallower than it actually is. Why does it look like that? It is because light rays travelling from water into
         air bend away from the normal, creating a virtual image closer to the surface.</p>
+
     <h2>2. Drag the Angle</h2>
     <p>When light enters a new medium straight along the normal line, its speed changes but it passes straight through
         without bending at all. As the angle of incidence increases, the light ray bends more significantly, with a
         larger angle of refraction.</p>
     <canvas id="rayCanvas" width="600" height="350"></canvas>
     <input id="angle" type="range" min="0" max="80" value="30">
+    <p id="angleText"></p>
+
     <h2>3. Change Material</h2>
     <button id="airBtn">Air</button>
     <button id="waterBtn">Water</button>
     <button id="glassBtn">Glass</button>
+    <p id="materialText"></p>
     <p>Among air, water, and glass, glass bends light the most, followed by water, while air bends light the least. A
         material's bending power depends on its refractive index. Air has a refractive index of approximately 1.00,
         water is 1.33, and glass is 1.50 to 1.70. Because light slows down more in glass than in water or air, glass has
         the highest optical density and causes the sharpest change in light direction.</p>
+
     <h2>4. Critical Angle</h2>
     <p>The critical angle is the specific incident angle at which the refracted light ray travels along the boundary
         surface at 90 degrees. When the incident angle exceeds the critical angle, refraction stops completely and light
@@ -43,6 +49,7 @@
     <canvas id="criticalCanvas" width="600" height="350"></canvas>
     <input id="criticalAngle" type="range" min="0" max="80" value="30">
     <p id="criticalResult"></p>
+
     <h2>5. Real Life</h2>
     <p>When you go to a swimming pool, it appears to be shallower than it really is because light bends when leaving the
         water surface. Optical fibres also use a high-index core surrounded by lower-index cladding to keep light
@@ -51,6 +58,17 @@
     <p>In conclusion, refraction is the change in light speed and direction when passing through different media. Try
         placing a piece of glass inside a container filled with vegetable oil to see how light barely bends when the
         refractive indices match.</p>
+
+    <h2>6. Quick Quiz</h2>
+    <p>Which media is more dense?</p>
+    <button id="quiz1a">Water</button>
+    <button id="quiz1b">Glass</button>
+    <p id="quiz1Result"></p>
+    <p>If the incident angle exceeds the critical angle, what will it do?</p>
+    <button id="quiz2a">Refraction</button>
+    <button id="quiz2b">Total internal reflection</button>
+    <p id="quiz2Result"></p>
+
     <script src="script.js"></script>
 </body>
 
